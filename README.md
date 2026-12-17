@@ -1,6 +1,18 @@
 # El aire que no vemos
 
-Especial de periodismo ambiental sobre el PM2,5 en el Valle de Aburrá. Explora las 24 horas en 23 estaciones, consulta un día, compara dos paradas o descarga los registros en CSV. El corte abarca enero a octubre de 2026.
+**[Explorar el especial interactivo](https://helectron.github.io/Calidad-aire-26/)** · [Ver el análisis en Python](analisis_calidad_aire.ipynb) · [Leer mis aprendizajes](APRENDIZAJES.md)
+
+¿Qué cambia en el aire cuando pasamos por el mismo lugar a distintas horas? En este proyecto personal de periodismo ambiental apliqué lo aprendido en el **bootcamp EstudIA de la Universidad EAFIT** a las mediciones de PM2,5 del Valle de Aburrá.
+
+En Belén Las Mercedes, la concentración media a las 6 de la mañana fue de **30,7 µg/m³**. A las 3 de la tarde fue de **8,7 µg/m³**. Para comparar las dos horas usé únicamente los 261 días con ambas lecturas entre enero y octubre de 2026.
+
+[<img src="reloj.png" width="340" alt="Reloj de Belén Las Mercedes. La barra más larga corresponde a las 6 de la mañana.">](https://helectron.github.io/Calidad-aire-26/#consulta)
+
+*El reloj muestra el promedio de todas las lecturas disponibles en cada hora. Por eso sus cifras pueden diferir de la comparación de días emparejados.*
+
+## Del archivo a la historia
+
+Con Python y apoyo de IA, reuní 230 archivos de SIATA y revisé los datos faltantes. Elegí un reloj de 24 horas para que cada lector pudiera buscar la hora de su viaje. El especial permite explorar 23 estaciones y descargar las mediciones en CSV.
 
 ## Leer y publicar
 
